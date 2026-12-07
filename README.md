@@ -106,7 +106,7 @@ Users should avoid submitting confidential workplace information or sensitive pe
 
 ## 7. Team Members
 
-**Project Developer:** [Insert Your Full Name]
+**Project Developer:** [Sonwabile Vumisa moloi]
 
 **Project Name:** AI Workplace Productivity Assistant
 
